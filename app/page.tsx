@@ -159,7 +159,7 @@ export default function Page() {
               href="#home"
               className="font-mono text-sm font-semibold uppercase tracking-[0.32em] text-sky-300 transition hover:text-sky-50"
             >
-              Aastha.sys
+              Aastha Thakur
             </a>
             <nav
               aria-label="Primary navigation"
