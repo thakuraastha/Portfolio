@@ -67,16 +67,16 @@ const projects = [
     href: 'https://github.com/thakuraastha/Eloquence',
   },
   {
-    name: 'PricePulse',
-    tag: 'Predictive Modeling',
-    detail: 'Machine learning pipeline for electronics rating prediction, built from exploratory analysis through model evaluation and API readiness.',
+    name: 'Beat.it',
+    tag: 'Full-Stack Product',
+    detail: 'Music streaming web application that shows end-to-end product engineering with authentication, media workflows, search, and admin tooling.',
     highlights: [
-      'Performed EDA, cleaning, feature engineering, scaling, and model comparison for a complete ML workflow.',
-      'Evaluated Random Forest, Gradient Boosting, and XGBoost, reaching approximately 0.95 test R2.',
-      'Packaged prediction logic behind Flask APIs to show deployment-oriented ML engineering.',
+      'Built core product flows including user authentication, song pages, album pages, profiles, and search.',
+      'Implemented custom player controls and media-management workflows for a usable streaming experience.',
+      'Added admin dashboard functionality, showing full-stack thinking across users, content, and operations.',
     ],
-    tech: ['Pandas', 'scikit-learn', 'XGBoost', 'Flask'],
-    href: 'https://github.com/thakuraastha/PricePulse',
+    tech: ['Node.js', 'Express', 'Firebase', 'Cloudinary', 'JavaScript'],
+    href: 'https://github.com/thakuraastha/beat.it',
   },
   {
     name: 'Medusa-Protocol',
@@ -89,6 +89,18 @@ const projects = [
     ],
     tech: ['Python', 'OpenCV', 'AES', 'ResNet50', 'SSIM'],
     href: 'https://github.com/thakuraastha/Medusa-Protocol',
+  },
+  {
+    name: 'PricePulse',
+    tag: 'Predictive Modeling',
+    detail: 'Machine learning pipeline for electronics rating prediction, built from exploratory analysis through model evaluation and API readiness.',
+    highlights: [
+      'Performed EDA, cleaning, feature engineering, scaling, and model comparison for a complete ML workflow.',
+      'Evaluated Random Forest, Gradient Boosting, and XGBoost, reaching approximately 0.95 test R2.',
+      'Packaged prediction logic behind Flask APIs to show deployment-oriented ML engineering.',
+    ],
+    tech: ['Pandas', 'scikit-learn', 'XGBoost', 'Flask'],
+    href: 'https://github.com/thakuraastha/PricePulse',
   },
   {
     name: 'Scholar',
